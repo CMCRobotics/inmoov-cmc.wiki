@@ -1,2 +1,2 @@
-- [ ] re-drill and thermo-putty fit pulley wheels to servos
+- [ ] re-drill and thermo-putty fit pulley wheels to servos ([[HowTo|Mechanics#pulley-with-servo-interface-too-small]])
 - [ ] print missing parts (which?)
