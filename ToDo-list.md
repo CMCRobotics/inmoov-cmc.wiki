@@ -1,0 +1,2 @@
+- [ ] re-drill and thermo-putty fit pulley wheels to servos
+- [ ] print missing parts (which?)
