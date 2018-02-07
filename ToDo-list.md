@@ -1,2 +1,7 @@
-- [ ] re-drill and thermo-putty fit pulley wheels to servos ([[HowTo|Mechanics#pulley-with-servo-interface-too-small]])
-- [ ] print missing parts (which?)
+- re-drill and thermo-putty fit pulley wheels to servos ([[HowTo|Mechanics#pulley-with-servo-interface-too-small]])
+- print missing parts
+  - [[leftthumb5|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=leftthumb5.stl]]
+  - [[Bolt_entretoise7|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=Bolt_entretoise7.stl]]
+  - [[LeftRobpart4V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart4V4.stl]]
+  - [[LeftRobpart3V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart3V4.stl]]
+  - [[LeftTensionerV1|http://inmoov.fr/wp-content/uploads/stl/Forearm-and-Servo-Bed/LeftTensionerV1.stl]]
