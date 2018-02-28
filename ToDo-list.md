@@ -1,6 +1,6 @@
-- re-drill and thermo-putty fit pulley wheels to servos ([[HowTo|Mechanics#pulley-with-servo-interface-too-small]])
 - print missing parts
-  - [[Bolt_entretoise7|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=Bolt_entretoise7.stl]] - only 2 pieces needed (uploaded to Idea^2 OctoPrint as InMoov/Bolt_entretoise7_only_part.stl and sliced)
   - [[LeftRobpart4V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart4V4.stl]]
   - [[LeftRobpart3V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart3V4.stl]]
   - [[LeftTensionerV1|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Forearm-and-Servo-Bed&parts=LeftTensionerV1.stl]]
+- re-drill holes for Bolt_entretoise7 (should be 8 mm, it is 7.6 mm now)
+- start assembling hand
