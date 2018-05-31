@@ -1,5 +1,5 @@
 - print missing parts
-  - [[LeftRobpart4V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart4V4.stl]]
+  - [[LeftRobpart4V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart4V4.stl]] (printed on 31.5.2018 ?)
   - [[LeftRobpart3V4|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Left-Hand&parts=LeftRobpart3V4.stl]]
   - [[LeftTensionerV1|http://inmoov.fr/inmoov-stl-3d/?bodyparts=Forearm-and-Servo-Bed&parts=LeftTensionerV1.stl]]
 - start assembling hand
